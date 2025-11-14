@@ -1,0 +1,23 @@
+// --- BẮT ĐẦU FILE ---
+
+// 1. KHỐI NÀY PHẢI LÀ KHỐI ĐẦU TIÊN
+pluginManagement {
+    // ... nội dung cấu hình plugin và phiên bản AGP 8.5.1
+    repositories {
+        // ...
+    }
+    plugins {
+        id 'com.android.application' version '8.5.1' apply false
+        id 'com.android.library' version '8.5.1' apply false
+    }
+}
+
+// 2. CÁC CÂU LỆNH INCLUDE VÀ PROJECTDIR TIẾP THEO
+include ':app'
+include ':capacitor-cordova-android-plugins'
+project(':capacitor-cordova-android-plugins').projectDir = new File('./capacitor-cordova-android-plugins')
+
+// 3. CÁC CÂU LỆNH APPLY SAU CÙNG
+apply from: 'capacitor.settings.gradle'
+
+// --- KẾT THÚC FILE ---

@@ -1,0 +1,99 @@
+/* Màu sắc tươi sáng */
+:root {
+  --primary-color: #3498db; /* Xanh dương tươi sáng */
+  --secondary-color: #2ecc71; /* Xanh lá */
+  --background-color: #ecf0f1; /* Nền nhạt */
+  --text-color: #2c3e50; /* Văn bản đậm */
+}
+
+/* Cài đặt chung */
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+.app-container {
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+h1 {
+  color: var(--primary-color);
+}
+
+/* Màn hình chính */
+.total-display {
+  font-size: 2em;
+  margin: 20px 0;
+  color: var(--primary-color);
+}
+
+.quick-buttons {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 30px;
+}
+
+.quick-buttons button {
+  background-color: var(--secondary-color);
+  color: white;
+  border: none;
+  padding: 15px 20px;
+  font-size: 1.1em;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.quick-buttons button:hover {
+  background-color: #27ae60;
+}
+
+.history-button {
+  background-color: #f39c12; /* Màu cam */
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Màn hình lịch sử */
+.history-list {
+  list-style: none;
+  padding: 0;
+  max-height: 300px;
+  overflow-y: auto;
+  text-align: left;
+}
+
+.history-list li {
+  background-color: #ecf0f1;
+  padding: 10px;
+  margin-bottom: 5px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.back-button {
+  margin-bottom: 15px;
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
